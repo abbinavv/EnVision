@@ -5,7 +5,7 @@
 </p>
 
 <p align="center">
-  <strong>Scan, Visualize & Manage Your Spaces in 3D</strong>
+  <strong>Scan, Visualize & Manage Your Spaces in 3D</strong> 
 </p>
 
 <p align="center">
